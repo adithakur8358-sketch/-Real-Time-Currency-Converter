@@ -18,3 +18,5 @@ A lightweight Python tool for international travelers to convert currencies in r
    ```bash
    python main.py
    ```
+1. ## 🤝 Contributing
+Contributions, issues, and feature requests are welcome!
